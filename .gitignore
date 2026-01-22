@@ -1,0 +1,18 @@
+# 사용자 정의 제외 폴더
+전성태팀장님/
+data/
+
+# Python 공통 제외 항목
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Streamlit 관련
+.streamlit/
+
+# 운영체제 및 기타
+.DS_Store
+Thumbs.db
